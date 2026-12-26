@@ -124,13 +124,67 @@ export default function Work() {
           <dl className="nums">
             <div>
               <dt>kinds of transaction</dt>
-              <dd>40+</dd>
+              <dd>40</dd>
             </div>
             <div>
               <dt>more consistent sorting</dt>
               <dd>30%</dd>
             </div>
           </dl>
+        </article>
+        <article className="jc" id="j4">
+          <div className="tell">
+            <h3>DigiTruce</h3>
+            <p className="role">
+              AI/LLM engineering intern at a cybersecurity company, October to December 2026.
+            </p>
+            <p className="big">
+              I built their tender tool on my own, from the first commit to something ready to
+              deploy.
+            </p>
+            <p className="more">
+              It gathers government tenders, scans every document for viruses and walks each tender
+              through a go or no-go decision. If a run gets cut off, it picks up where it stopped,
+              then checks its count against the portal’s.
+            </p>
+            <dl className="nums">
+              <div>
+                <dt>or so pages in a full run</dt>
+                <dd>5,000</dd>
+              </div>
+              <div>
+                <dt>person who built it</dt>
+                <dd>1</dd>
+              </div>
+            </dl>
+          </div>
+          <div className="scene" id="j4s">
+            <div className="sheets" id="sheets" aria-hidden="true">
+              {Array.from({ length: 48 }, (_, i) => (
+                <i key={i} />
+              ))}
+            </div>
+            <svg className="cord" id="cord" viewBox="0 0 520 130" aria-hidden="true">
+              <path className="feed" d="M500 62h74" />
+              <path className="wire" />
+              <g className="plug">
+                <path d="M-46 0a22 22 0 0 1 22-22h20a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6h-20a22 22 0 0 1-22-22Z" />
+                <path className="pins" d="M4-10h16M4 10h16" />
+              </g>
+              <path
+                className="wall"
+                d="M452 28h34a20 20 0 0 1 20 20v28a20 20 0 0 1-20 20h-34a8 8 0 0 1-8-8V36a8 8 0 0 1 8-8Z"
+              />
+            </svg>
+            <div className="plugfoot">
+              <p id="j4t" aria-live="polite">
+                Collecting pages.
+              </p>
+              <button className="do" id="more4">
+                Pull the plug
+              </button>
+            </div>
+          </div>
         </article>
       </div>
     </section>

@@ -2524,3 +2524,107 @@ html:not(.live) #toy {
     margin: -33px;
   }
 }
+
+/* DigiTruce: a run that carries on after the plug is pulled */
+#j4 {
+  grid-column: 1/-1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.95fr);
+  gap: 5vw;
+  align-items: center;
+  margin-top: clamp(20px, 3vw, 50px);
+}
+.sheets {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  gap: clamp(5px, 0.6vw, 9px);
+}
+.sheets i {
+  aspect-ratio: 3/4;
+  position: relative;
+  border-radius: 7px 45% 7px 7px;
+  background: #83b7ce;
+  transition:
+    background-color 0.3s,
+    transform 0.45s var(--ease);
+}
+.sheets i::after {
+  content: "";
+  position: absolute;
+  inset: 48% 22% 18%;
+  border-block: 2px solid #9ccbdf;
+}
+.sheets .got {
+  background: #17384a;
+}
+.sheets .now {
+  background: var(--hot);
+  transform: translateY(-5px) rotate(-5deg);
+}
+.cord {
+  display: block;
+  width: 100%;
+  overflow: visible;
+  cursor: pointer;
+  margin-top: 6px;
+}
+.cord path {
+  fill: #17384a;
+}
+.cord .wire,
+.cord .pins {
+  fill: none;
+  stroke: #17384a;
+  stroke-width: 9;
+  stroke-linecap: round;
+}
+.cord .pins {
+  stroke-width: 6;
+}
+.cord .feed {
+  fill: none;
+  stroke: #6ea6bf;
+  stroke-width: 12;
+  stroke-linecap: round;
+}
+.cord .plug path:first-child {
+  fill: var(--hot);
+}
+.plugfoot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  min-height: 60px;
+}
+.plugfoot p {
+  font-weight: 500;
+  font-size: 19px;
+  line-height: 1.35;
+  max-width: 17em;
+}
+.plugfoot .do {
+  flex: none;
+  min-width: 9.4em;
+}
+@media (max-width: 760px) {
+  #j4 {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 34px;
+    margin-top: 0;
+  }
+  #j4 .scene {
+    margin-right: 42px;
+  }
+  .sheets {
+    grid-template-columns: repeat(8, 1fr);
+  }
+  .plugfoot {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    min-height: 124px;
+  }
+}

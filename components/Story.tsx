@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect } from "react";
+import { initPlug } from "@/lib/story/plug";
 import { initStory } from "@/lib/story/story";
 import { initToys } from "@/lib/story/toys";
 import { initYear } from "@/lib/story/year";
@@ -18,6 +19,7 @@ export default function Story({ from, days }: { from: string; days: number[] }) 
     if (started) return;
     started = true;
     initStory(initToys(), tools);
+    initPlug();
     initYear({ from, n: days });
   }, [from, days]);
   return null;

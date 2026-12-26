@@ -12,7 +12,7 @@ export const TOOLS: Tool[] = [
   {
     id: "typescript",
     name: "TypeScript",
-    used: ["drop", "orbit", "flick"],
+    used: ["j4", "drop", "orbit", "flick"],
     main: true,
   },
   {
@@ -24,13 +24,13 @@ export const TOOLS: Tool[] = [
   {
     id: "postgresql",
     name: "PostgreSQL",
-    used: ["j1", "drop"],
+    used: ["j1", "j4", "drop"],
     main: true,
   },
   {
     id: "react",
     name: "React",
-    used: ["j1", "orbit", "think"],
+    used: ["j1", "j4", "orbit", "think"],
     main: true,
   },
   {
@@ -47,7 +47,7 @@ export const TOOLS: Tool[] = [
   {
     id: "python",
     name: "Python",
-    used: ["j2", "j3", "bank", "packet"],
+    used: ["j2", "j3", "j4", "bank", "packet"],
     main: true,
   },
   {
@@ -78,7 +78,7 @@ export const TOOLS: Tool[] = [
   {
     id: "docker",
     name: "Docker",
-    used: ["packet"],
+    used: ["j4", "packet"],
   },
   {
     id: "c",
