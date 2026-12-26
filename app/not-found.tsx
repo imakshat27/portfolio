@@ -1,14 +1,17 @@
-import Link from "next/link";
-
 export default function NotFound() {
   return (
-    <section className="site-width missing-page">
-      <p className="eyebrow">404 / A missing panel</p>
-      <h1>This page wandered off.</h1>
-      <p>Let’s get you back to the story.</p>
-      <Link href="/" className="ink-button">
-        Back to the homepage
-      </Link>
-    </section>
+    <main className="lost">
+      <h1>This request got lost.</h1>
+      <p className="lead">There’s nothing at this address.</p>
+      {/* a full load, so the page starts fresh */}
+      {/* eslint-disable-next-line @next/next/no-html-link-for-pages */}
+      <a
+        className="do"
+        href="/"
+        style={{ display: "inline-flex", alignItems: "center", textDecoration: "none" }}
+      >
+        Take me home
+      </a>
+    </main>
   );
 }

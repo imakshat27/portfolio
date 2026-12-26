@@ -11,4 +11,6 @@ After deployment:
 5. If the pages.dev address or other domains also serve the site, use Cloudflare's domain redirect settings to send them to https://imakshat.com. The canonical tag is already present.
 6. Run PageSpeed Insights against the deployed homepage. Look at mobile LCP, CLS, and INP; the local build does not establish a production speed score.
 
-The contact form retains the existing FormSubmit endpoint. It uses native required/email validation and only confirms delivery on the provider's page. No test messages were sent.
+The GitHub numbers on the homepage are read from the public profile once per build (`lib/github.ts`), and the page says which day they were counted. A new deployment refreshes them. If GitHub cannot be reached, the build uses `lib/github-snapshot.json`.
+
+The link preview image is `app/opengraph-image.png`, with its description in `app/opengraph-image.alt.txt`.

@@ -1,0 +1,138 @@
+export default function Work() {
+  return (
+    <section id="jobs">
+      <h2 className="jh">Where I work</h2>
+      <div className="cards">
+        <article className="jc" id="j1">
+          <div className="scene" id="j1s">
+            <div className="say">
+              <p id="j1t">Everyone gets in.</p>
+            </div>
+          </div>
+          <div className="tell">
+            <h3>Sstudize Labs</h3>
+            <p className="role">
+              Software Development Lead since March 2026. I started as an intern.
+            </p>
+            <p className="big">
+              I led the rebuild of the whole platform, from something that struggled under load to
+              something quick that grows by itself.
+            </p>
+            <div
+              className="flip"
+              role="group"
+              aria-label="See the platform before and after the rebuild"
+            >
+              <button data-w="old" aria-pressed="false">
+                Before
+              </button>
+              <button data-w="new" aria-pressed="true">
+                After
+              </button>
+            </div>
+            <p className="flipn" id="flipt" aria-live="polite">
+              When students pile in, more servers start.
+            </p>
+            <button className="do" id="more1">
+              Send 100 students
+            </button>
+            <p className="more">
+              It’s an AI-enabled learning platform. I shape how it is built, review the code and
+              ship the releases. I also stress test it, trace what breaks all the way down to the
+              database, and fix it at the cause.
+            </p>
+            <dl className="nums">
+              <div>
+                <dt>students on the platform</dt>
+                <dd>500+</dd>
+              </div>
+              <div>
+                <dt>quicker API responses</dt>
+                <dd>35%</dd>
+              </div>
+            </dl>
+          </div>
+        </article>
+        <article className="jc" id="j2">
+          <div className="scene" id="j2s">
+            <div className="web" aria-hidden="true">
+              <i className="tabs"></i>
+              <div className="room" id="room">
+                <b data-e="t">Book a seat</b>
+                <i data-e="a"></i>
+                <i data-e="b"></i>
+                <i data-e="p"></i>
+                <span data-e="go">Book</span>
+                <u id="eye"></u>
+                <svg id="ptr" viewBox="0 0 32 36">
+                  <path
+                    d="M5 3.500 27 18.500 17 20.500 12 30.500Z"
+                    fill="#b8432f"
+                    stroke="#edf5f8"
+                    strokeWidth="3"
+                    strokeLinejoin="round"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+          <div className="say">
+            <p id="j2t" aria-live="off">
+              Looking for the button.
+            </p>
+            <button className="do" id="more2">
+              Move things around
+            </button>
+          </div>
+          <div className="flip" role="group" aria-label="How the agent finds the button">
+            <button data-w="old" aria-pressed="true">
+              Reads it
+            </button>
+            <button data-w="new" aria-pressed="false">
+              Looks at it
+            </button>
+          </div>
+          <p className="flipn" id="howt">
+            It goes through the page’s code. Drag things about to make it harder.
+          </p>
+          <h3>Samsung PRISM</h3>
+          <p className="role">R&D intern since May 2026, working on generative AI.</p>
+          <p className="more">
+            Websites rearrange themselves all the time. I work on browser agents that keep going
+            anyway, and compare agents that read a page’s code with agents that look at it.
+          </p>
+        </article>
+        <article className="jc" id="j3">
+          <h3>Metis</h3>
+          <p className="role">AI developer intern at Metis Intellisystems, May to June 2026.</p>
+          <div className="scene" id="j3s"></div>
+          <div className="say">
+            <p id="j3t">Payments go in mixed up and come out sorted.</p>
+            <button className="do" id="more3">
+              Add a statement
+            </button>
+          </div>
+          <div className="guess">
+            <p id="gq">What was this one for?</p>
+            <p id="raw"></p>
+            <div id="opts"></div>
+          </div>
+          <p className="more">
+            I built the pipeline that cleans up UPI, IMPS, NEFT and RTGS records and works out what
+            each one was for.
+          </p>
+          <dl className="nums">
+            <div>
+              <dt>kinds of transaction</dt>
+              <dd>40+</dd>
+            </div>
+            <div>
+              <dt>more consistent sorting</dt>
+              <dd>30%</dd>
+            </div>
+          </dl>
+        </article>
+      </div>
+    </section>
+  );
+}
