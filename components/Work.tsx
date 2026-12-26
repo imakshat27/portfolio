@@ -139,18 +139,18 @@ export default function Work() {
               AI/LLM engineering intern at a cybersecurity company, October to December 2026.
             </p>
             <p className="big">
-              I built their tender tool on my own, from the first commit to something ready to
-              deploy.
+              I built an internal automation platform on my own, from the first commit to something
+              ready to deploy.
             </p>
             <p className="more">
-              It gathers government tenders, scans every document for viruses and walks each tender
-              through a go or no-go decision. If a run gets cut off, it picks up where it stopped,
-              then checks its count against the portal’s.
+              Long jobs can get cut off and still carry on from where they stopped, and everything
+              they bring in is searchable. The next step I scoped was AI search, so you could ask
+              for what you need in plain words.
             </p>
             <dl className="nums">
               <div>
-                <dt>or so pages in a full run</dt>
-                <dd>5,000</dd>
+                <dt>automated tests behind it</dt>
+                <dd>220+</dd>
               </div>
               <div>
                 <dt>person who built it</dt>
@@ -178,7 +178,7 @@ export default function Work() {
             </svg>
             <div className="plugfoot">
               <p id="j4t" aria-live="polite">
-                Collecting pages.
+                Working through the pile.
               </p>
               <button className="do" id="more4">
                 Pull the plug

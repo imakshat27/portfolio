@@ -8,7 +8,7 @@ I study IT at VIT Vellore and lead development at Sstudize Labs. I work mostly o
 
 - **Sstudize Labs**, Software Development Lead. I led the rebuild of the learning platform into something quick that grows by itself when students pile in.
 - **Samsung PRISM**, R&D intern. I work on browser agents that keep going when a page changes, and compare ones that read the code with ones that look at the screen.
-- **DigiTruce**, AI/LLM engineering intern, October to December 2026. I built their tender tool on my own. It gathers government tenders, virus scans the documents and carries on where it stopped if a run is cut off.
+- **DigiTruce**, AI/LLM engineering intern, October to December 2026. I built an internal automation platform on my own, with long jobs that carry on where they stopped if they get cut off.
 - **Metis Intellisystems**, AI developer intern, May to June 2026. I built a pipeline that cleans up bank transactions and works out what each one was for.
 
 ## Things I've made
