@@ -1,72 +1,43 @@
-# Akshat Agarwal 🚀
+# Akshat Agarwal
 
-**Web Developer | Frontend-focused | Builder by instinct**
+This is the code for my portfolio, [imakshat.com](https://imakshat.com).
 
-🌐 Portfolio: [imakshat.com](https://imakshat.com)
+I study IT at VIT Vellore and lead development at Sstudize Labs. I work mostly on backends and systems, and I like figuring out what happens after you press the button. The site is built around that: press it, then follow one request down the page.
 
----
+## Where I work
 
-## 👋 About Me
+- **Sstudize Labs**, Software Development Lead. I led the rebuild of the learning platform into something quick that grows by itself when students pile in.
+- **Samsung PRISM**, R&D intern. I work on browser agents that keep going when a page changes, and compare ones that read the code with ones that look at the screen.
+- **Metis Intellisystems**, AI developer intern, May to June 2026. I built a pipeline that cleans up bank transactions and works out what each one was for.
 
-I’m a web developer who enjoys turning ideas into **fast, intuitive, and scalable** web experiences.  
-I care deeply about **clean UI, thoughtful UX, and solid engineering fundamentals**.
+## Things I've made
 
-Whether it’s crafting smooth animations, building full-stack features, or optimizing performance — I like shipping things that *feel good to use*.
+- [Drop](https://droppp.tech): a weekly show for things students at VIT build
+- [Orbit](https://orbit.imakshat.com): my files, notes, calendar and site stats in one place
+- [Flick](https://flick.aksht.site): a shared disposable camera for parties
+- [PacketSim](https://github.com/imakshat27/CN-Sim): cut a cable and watch the packets find another way
+- [BankStatementRAG](https://github.com/imakshat27/bank-statement-rag): ask your bank statement a question, on your own machine
+- [ThinkBoard](https://github.com/imakshat27/notes-app-mern): notes, with a limit on requests counted in Redis
 
----
+## What I use
 
-## 🧠 Tech Stack
+TypeScript, Node.js, PostgreSQL, Redis, React, Next.js, Python, Supabase and Docker. The site shows where I used each one.
 
-**Frontend**
-- React, Next.js
-- TypeScript, JavaScript (ES6+)
-- Tailwind CSS, CSS Modules
-- HTML5, CSS3
+## Running this site
 
-**Backend & Tools**
-- Node.js
-- REST APIs
-- Git & GitHub
-- Vercel
-- MongoDB / Firebase *(if applicable)*
+It's a static Next.js site with a canvas behind the page and Lenis for scrolling.
 
-**Extras**
-- Responsive design
-- Performance optimization
-- Component-driven development
-- Accessibility-first mindset
+```bash
+npm install
+npm run dev
+```
 
----
+`npm run build` writes the finished site to `out/`. Pushing to `main` deploys it through Cloudflare Pages.
 
-## 🛠️ Projects
+- `components/` holds one file per section of the page.
+- `lib/story/` holds the animation, the project toys and the GitHub year.
+- `lib/github.ts` reads my public contributions once per build, so the numbers update with each deployment.
 
-Some things I’ve built:
-- ⚡ Interactive web apps with Next.js  
-- 🎨 Clean, responsive UI systems  
-- 🔐 Auth-enabled dashboards  
-- 📊 Data-driven interfaces  
+## Say hello
 
-👉 Full project list & live demos:  
-**[imakshat.com](https://imakshat.com)**
-
----
-
-## 💡 What I Care About
-
-- Writing readable, maintainable code
-- Building products with real users in mind
-- Learning new tools and improving every iteration
-- Balancing aesthetics with performance
-
----
-
-## 📫 Let’s Connect
-
-- 🌐 Portfolio: [imakshat.com](https://imakshat.com)
-- 💼 LinkedIn: [imakshat27](https://linkedin.com/in/imakshat27)
-- 🐦 Twitter/X: [imakshat_27](https://x.com/imakshat_27)
-- 📧 Email: [agarwalakshat2710@gmail.com](mailto:agarwalakshat2710@gmail.com)
-
----
-
-⭐ If you like my work, feel free to star the repo or reach out — always happy to collaborate.
+[agarwalakshat2710@gmail.com](mailto:agarwalakshat2710@gmail.com), [LinkedIn](https://linkedin.com/in/imakshat27) or [X](https://x.com/imakshat_27)
