@@ -21,6 +21,14 @@ export default function Hero({ total, recent }: { total: number; recent: number[
           ))}
         </span>
       </h1>
+      <p className="reach">
+        <a className="way" id="hi" href="#bye">
+          <span>Say hello</span>
+        </a>
+        <a className="way" href="/resume.pdf">
+          <span>Résumé</span>
+        </a>
+      </p>
       <canvas id="over" aria-hidden="true"></canvas>
       <button className="press burst" id="press" aria-label="Press me. Hold for more.">
         <span aria-hidden="true">

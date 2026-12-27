@@ -275,7 +275,7 @@ h1 {
 }
 :root {
   --hot: #b8432f;
-  --gut: clamp(44px, 7vw, 110px);
+  --gut: clamp(44px, 8vw, 118px);
 }
 #bar {
   position: fixed;
@@ -2409,5 +2409,34 @@ html:not(.live) .pj {
   }
   .ways {
     margin-top: 1px;
+  }
+}
+
+/* a way to reach me from the first screen, small enough to leave the button in charge */
+.reach {
+  position: absolute;
+  z-index: 3;
+  left: var(--pad);
+  bottom: 10px;
+  display: flex;
+  gap: 24px;
+}
+@media (max-width: 760px) {
+  .reach {
+    left: 20px;
+    bottom: 8px;
+  }
+}
+@media (min-width: 761px) and (max-width: 1240px) {
+  #sk6 {
+    bottom: 64px;
+  }
+}
+@media (max-width: 760px) {
+  .reach {
+    bottom: 2px;
+  }
+  #sk2 {
+    bottom: 46px;
   }
 }
