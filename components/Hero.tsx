@@ -93,10 +93,10 @@ export default function Hero({ total, recent }: { total: number; recent: number[
         className="stk"
         id="sk5"
         data-go="#work"
-        data-pick="think"
-        aria-label="A note from ThinkBoard. See the project."
+        data-pick="helpdesk"
+        aria-label="A question from Campus Helpdesk. See the project."
       >
-        Lab file, then sleep
+        How does FFCS work?
       </button>
       <button
         className="stk"

@@ -67,7 +67,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           {/* without scripts: open the lists and hide the controls that need them */}
           <style>
             {
-              ".fold{grid-template-rows:1fr!important}.jc{display:block!important}.used,.show,#toy,.yearbox,.yearfoot,.stage,#goal,#mailmsg,#again,#burst{display:none!important}"
+              ".jc,.pj{display:block!important}.rest{display:grid!important;grid-template-columns:repeat(3,1fr)!important;gap:18px!important}.try,.used,.show,.yearbox,.yearfoot,.stage,#goal,#mailmsg,#again,#burst{display:none!important}"
             }
           </style>
         </noscript>

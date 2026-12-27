@@ -11,37 +11,37 @@ export const TOOLS: Tool[] = [
   {
     id: "typescript",
     name: "TypeScript",
-    used: ["j4", "drop", "orbit", "flick"],
+    used: ["j4", "klynt", "drop", "orbit", "flick"],
   },
   {
     id: "nodedotjs",
     name: "Node.js",
-    used: ["j1", "think"],
+    used: ["j1"],
   },
   {
     id: "postgresql",
     name: "PostgreSQL",
-    used: ["j1", "j4", "drop"],
+    used: ["j1", "j4", "helpdesk", "klynt", "drop"],
   },
   {
     id: "react",
     name: "React",
-    used: ["j1", "j4", "orbit", "think"],
+    used: ["j1", "j4", "helpdesk", "orbit"],
   },
   {
     id: "redis",
     name: "Redis",
-    used: ["think"],
+    used: ["klynt"],
   },
   {
     id: "nextdotjs",
     name: "Next.js",
-    used: ["j1", "drop"],
+    used: ["j1", "klynt", "drop"],
   },
   {
     id: "python",
     name: "Python",
-    used: ["j2", "j3", "j4", "bank", "packet"],
+    used: ["j2", "j3", "j4", "helpdesk", "klynt", "packet", "bank"],
   },
   {
     id: "supabase",
@@ -51,17 +51,18 @@ export const TOOLS: Tool[] = [
   {
     id: "javascript",
     name: "JavaScript",
-    used: ["think", "packet"],
+    used: ["packet"],
   },
   {
     id: "express",
     name: "Express",
-    used: ["j1", "think"],
+    used: ["j1"],
   },
   {
     id: "mongodb",
     name: "MongoDB",
-    used: ["think"],
+    used: [],
+    note: "It stores the notes in ThinkBoard, a small app I made.",
   },
   {
     id: "cloudflareworkers",
@@ -71,12 +72,13 @@ export const TOOLS: Tool[] = [
   {
     id: "docker",
     name: "Docker",
-    used: ["j4", "packet"],
+    used: ["j4", "klynt", "packet"],
   },
   {
     id: "c",
     name: "C",
-    used: ["campus"],
+    used: [],
+    note: "I used it to find the shortest delivery route across campus.",
   },
   {
     id: "ollama",
@@ -86,7 +88,7 @@ export const TOOLS: Tool[] = [
   {
     id: "tailwindcss",
     name: "Tailwind CSS",
-    used: ["think"],
+    used: ["helpdesk", "drop"],
   },
   {
     id: "git",

@@ -13,12 +13,13 @@ I study IT at VIT Vellore and lead development at Sstudize Labs. I work mostly o
 
 ## Things I've made
 
+- [Campus Helpdesk](https://github.com/imakshat27/campus-helpdesk): answers campus questions, and cites its source every time
+- Klynt: self-hosted trading, with a safety check on every order (still building it, practice money only)
+- [PacketSim](https://github.com/imakshat27/CN-Sim): a network lab on Linux routers, where you cut a cable and the packets find another way
 - [Drop](https://droppp.tech): a weekly show for things students at VIT build
-- [Orbit](https://orbit.imakshat.com): my files, notes, calendar and site stats in one place
-- [Flick](https://flick.aksht.site): a shared disposable camera for parties
-- [PacketSim](https://github.com/imakshat27/CN-Sim): cut a cable and watch the packets find another way
+- [Orbit](https://github.com/imakshat27/personal-dash): my files, notes, calendar and site stats in one place
+- [Flick](https://github.com/imakshat27/flick-releases): a shared disposable camera for parties
 - [BankStatementRAG](https://github.com/imakshat27/bank-statement-rag): ask your bank statement a question, on your own machine
-- [ThinkBoard](https://github.com/imakshat27/notes-app-mern): notes, with a limit on requests counted in Redis
 
 ## What I use
 

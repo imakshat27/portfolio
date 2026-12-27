@@ -18,7 +18,8 @@ export default function Story({ from, days }: { from: string; days: number[] }) 
   useEffect(() => {
     if (started) return;
     started = true;
-    initStory(initToys(), tools);
+    initStory(tools);
+    initToys();
     initPlug();
     initYear({ from, n: days });
   }, [from, days]);
