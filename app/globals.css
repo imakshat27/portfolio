@@ -2440,3 +2440,13 @@ html:not(.live) .pj {
     bottom: 46px;
   }
 }
+/* tablets: the photo sits below the button, clear of the intro */
+@media (min-width: 761px) and (max-width: 1020px) {
+  #sk1 {
+    left: auto;
+    right: 2vw;
+    top: calc(19svh + 106px);
+    width: 84px;
+    padding: 7px 7px 20px;
+  }
+}
