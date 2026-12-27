@@ -1,9 +1,8 @@
 export type Tool = {
   id: string;
   name: string;
-  /** Where I used it: a job (j1 Sstudize, j2 Samsung, j3 Metis) or a project. */
+  /** Where I used it: a job (j1 Sstudize, j2 Samsung, j3 Metis, j4 DigiTruce) or a project. */
   used: string[];
-  main?: boolean;
   /** Shown when nothing on the page uses it. */
   note?: string;
 };
@@ -13,25 +12,21 @@ export const TOOLS: Tool[] = [
     id: "typescript",
     name: "TypeScript",
     used: ["j4", "drop", "orbit", "flick"],
-    main: true,
   },
   {
     id: "nodedotjs",
     name: "Node.js",
     used: ["j1", "think"],
-    main: true,
   },
   {
     id: "postgresql",
     name: "PostgreSQL",
     used: ["j1", "j4", "drop"],
-    main: true,
   },
   {
     id: "react",
     name: "React",
     used: ["j1", "j4", "orbit", "think"],
-    main: true,
   },
   {
     id: "redis",
@@ -42,13 +37,11 @@ export const TOOLS: Tool[] = [
     id: "nextdotjs",
     name: "Next.js",
     used: ["j1", "drop"],
-    main: true,
   },
   {
     id: "python",
     name: "Python",
     used: ["j2", "j3", "j4", "bank", "packet"],
-    main: true,
   },
   {
     id: "supabase",
