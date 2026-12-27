@@ -1,25 +1,3 @@
-import type { ReactNode } from "react";
-
-const JOBS = [
-  ["j1", "Sstudize"],
-  ["j2", "Samsung"],
-  ["j4", "DigiTruce"],
-  ["j3", "Metis"],
-];
-
-function Job({ id, children }: { id: string; children: ReactNode }) {
-  return (
-    <article
-      className={id === "j1" ? "jc on" : "jc"}
-      id={id}
-      role="tabpanel"
-      aria-labelledby={`${id}b`}
-    >
-      {children}
-    </article>
-  );
-}
-
 function Flip({ label, a, b, on }: { label: string; a: string; b: string; on: "old" | "new" }) {
   return (
     <div className="flip" role="group" aria-label={label}>
@@ -46,55 +24,32 @@ function Nums({ of }: { of: [string, string][] }) {
   );
 }
 
-/** Four jobs share one card. The stream behind it takes a new shape for each (lib/story/story.js). */
+/** Four jobs on one screen. The stream runs through and between them (lib/story/story.js). */
 export default function Work() {
   return (
     <section id="jobs">
-      <div className="jtop">
-        <h2 className="jh">Where I work</h2>
-        <div id="who" role="tablist" aria-label="Where I work">
-          <i aria-hidden="true" />
-          {JOBS.map(([id, name]) => (
-            <button
-              key={id}
-              id={`${id}b`}
-              role="tab"
-              data-j={id}
-              aria-controls={id}
-              aria-selected={id === "j1"}
-              tabIndex={id === "j1" ? 0 : -1}
-            >
-              {name}
-            </button>
-          ))}
-        </div>
-      </div>
+      <h2 className="jh">Where I work</h2>
       <div className="cards" id="cards">
-        <Job id="j1">
+        <article className="jc" id="j1">
           <div className="tell">
-            <h3>Sstudize Labs</h3>
-            <p className="role">
-              Software Development Lead since March 2026. I started as an intern.
-            </p>
+            <h3>Sstudize</h3>
+            <p className="role">Software Development Lead, since March 2026</p>
             <p className="big">
-              I led the rebuild of the whole platform, from something that struggled under load to
-              something quick that grows by itself.
-            </p>
-            <p className="more">
-              It’s an AI-enabled learning platform. I shape how it is built, review the code, ship
-              the releases, and trace what breaks all the way down to the database.
+              I led the rebuild of the whole platform, so it stays quick and grows by itself.
             </p>
             <Nums
               of={[
-                ["500+", "students on the platform"],
-                ["35%", "quicker API responses"],
+                ["500+", "students"],
+                ["35%", "quicker API"],
               ]}
             />
           </div>
           <div className="stage">
             <div className="scene" id="j1s" />
             <div className="ctl">
-              <p id="j1t">Everyone gets in.</p>
+              <p>
+                <span id="j1t">Everyone gets in.</span>
+              </p>
               <Flip
                 label="The platform before and after the rebuild"
                 a="Before"
@@ -102,21 +57,17 @@ export default function Work() {
                 on="new"
               />
               <button className="do" id="more1">
-                Send a crowd
+                Send 70
               </button>
             </div>
           </div>
-        </Job>
-        <Job id="j2">
+        </article>
+        <article className="jc" id="j2">
           <div className="tell">
             <h3>Samsung PRISM</h3>
-            <p className="role">R&D intern since May 2026, working on generative AI.</p>
+            <p className="role">R&D intern, since May 2026</p>
             <p className="big">
               I work on browser agents that keep going when a website rearranges itself.
-            </p>
-            <p className="more">
-              Some read a page’s code and some look at it the way you do. I compare the two and find
-              where each one breaks. Drag things about to make it harder.
             </p>
           </div>
           <div className="stage">
@@ -150,38 +101,27 @@ export default function Work() {
               </button>
             </div>
           </div>
-        </Job>
-        <Job id="j4">
+        </article>
+        <article className="jc" id="j4">
           <div className="tell">
             <h3>DigiTruce</h3>
-            <p className="role">
-              AI/LLM engineering intern at a cybersecurity company, October to December 2026.
-            </p>
-            <p className="big">
-              I built an internal automation platform on my own, from the first commit to something
-              ready to deploy.
-            </p>
-            <p className="more">
-              Long jobs can get cut off and still carry on from where they stopped, and everything
-              they bring in is searchable. The next step I scoped was AI search, so you could ask
-              for what you need in plain words.
-            </p>
+            <p className="role">AI/LLM engineering intern, October to December 2026</p>
+            <p className="big">I built an internal automation platform on my own.</p>
             <Nums
               of={[
-                ["220+", "automated tests behind it"],
-                ["1", "person who built it"],
+                ["220+", "automated tests"],
+                ["1", "person on it"],
               ]}
             />
           </div>
           <div className="stage">
             <div className="scene" id="j4s">
               <div className="sheets" id="sheets" aria-hidden="true">
-                {Array.from({ length: 48 }, (_, i) => (
+                {Array.from({ length: 36 }, (_, i) => (
                   <i key={i} />
                 ))}
               </div>
               <svg className="cord" id="cord" viewBox="0 0 520 130" aria-hidden="true">
-                <path className="feed" d="M500 62h74" />
                 <path className="wire" />
                 <g className="plug">
                   <path d="M-46 0a22 22 0 0 1 22-22h20a6 6 0 0 1 6 6v32a6 6 0 0 1-6 6h-20a22 22 0 0 1-22-22Z" />
@@ -202,24 +142,18 @@ export default function Work() {
               </button>
             </div>
           </div>
-        </Job>
-        <Job id="j3">
+        </article>
+        <article className="jc" id="j3">
           <div className="tell">
-            <h3>Metis Intellisystems</h3>
-            <p className="role">AI developer intern, May to June 2026.</p>
+            <h3>Metis</h3>
+            <p className="role">AI developer intern, May to June 2026</p>
             <p className="big">
-              I built the pipeline that cleans up bank records and works out what each payment was
-              for.
+              I built the pipeline that works out what each bank payment was for.
             </p>
-            <div className="guess">
-              <p id="gq">What was this one for?</p>
-              <p id="raw"></p>
-              <div id="opts"></div>
-            </div>
             <Nums
               of={[
-                ["40", "kinds of transaction"],
-                ["30%", "more consistent sorting"],
+                ["40", "categories"],
+                ["30%", "more consistent"],
               ]}
             />
           </div>
@@ -232,7 +166,7 @@ export default function Work() {
               </button>
             </div>
           </div>
-        </Job>
+        </article>
       </div>
     </section>
   );
